@@ -1,5 +1,6 @@
 {
   "name": "yogaIntelliJ",
+  "homepage": "https://ksoham2003.github.io/Solution_Challenge_Sample",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -17,10 +18,12 @@
     "web-vitals": "^1.1.2"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [
